@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MarketLens</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="topbar">
+  <div class="brand">MarketLens <span>S&amp;P 500 market dynamics</span></div>
+  <nav id="tabs"></nav>
+  <div class="search"><input id="search" list="tickerList" placeholder="Search ticker or company"><datalist id="tickerList"></datalist></div>
+</header>
+<section id="globalbar">
+  <div class="gb-row">
+    <div class="gb-label">Time range <span id="rangeText"></span> <button id="rangeReset" class="link">reset</button></div>
+    <div id="brush"></div>
+  </div>
+  <div class="gb-row">
+    <div class="gb-label">Sectors</div><div id="chips"></div>
+  </div>
+  <div class="gb-row">
+    <div class="gb-label">Selected</div><div id="picked"></div>
+  </div>
+</section>
+<main id="view"><div class="loading">Loading data…</div></main>
+<footer>CSC 805 Data Visualization, Fall 2026, Group 4: Amirshayan Hamidin and Lance Ruiz. Data: Kaggle S&amp;P 500 daily prices and Wikipedia constituents, <span id="asof"></span>. The index shown is an equal weighted index of the constituents.</footer>
+<div id="tip"></div>
+<script src="vendor/d3.min.js"></script>
+<script src="vendor/topojson-client.min.js"></script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

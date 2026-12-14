@@ -1,0 +1,188 @@
+year,sector,companies,share,ret
+2010,Communication Services,15,0.0794,0.3265
+2010,Consumer Discretionary,41,0.1086,0.493
+2010,Consumer Staples,31,0.0582,0.2259
+2010,Energy,16,0.0605,0.1884
+2010,Financials,68,0.1941,0.1815
+2010,Health Care,51,0.0923,0.1614
+2010,Industrials,68,0.0991,0.2928
+2010,Information Technology,58,0.2315,0.2493
+2010,Materials,22,0.0379,0.2034
+2010,Real Estate,28,0.0184,0.2874
+2010,Utilities,28,0.0199,0.0927
+2011,Communication Services,15,0.0883,-0.0038
+2011,Consumer Discretionary,42,0.1124,0.1172
+2011,Consumer Staples,31,0.0576,0.188
+2011,Energy,18,0.067,0.093
+2011,Financials,69,0.1628,-0.0493
+2011,Health Care,52,0.0939,0.0833
+2011,Industrials,70,0.1068,0.0128
+2011,Information Technology,58,0.231,-0.0489
+2011,Materials,22,0.0392,-0.0617
+2011,Real Estate,28,0.0194,0.1231
+2011,Utilities,28,0.0215,0.1976
+2012,Communication Services,16,0.0942,0.2217
+2012,Consumer Discretionary,42,0.1108,0.2979
+2012,Consumer Staples,31,0.0586,0.1394
+2012,Energy,20,0.0575,0.1484
+2012,Financials,69,0.1472,0.2478
+2012,Health Care,52,0.0907,0.2809
+2012,Industrials,70,0.0959,0.2474
+2012,Information Technology,61,0.2712,0.1464
+2012,Materials,23,0.0305,0.3119
+2012,Real Estate,28,0.021,0.2575
+2012,Utilities,28,0.0224,0.0584
+2013,Communication Services,18,0.1236,0.8048
+2013,Consumer Discretionary,44,0.1207,0.5111
+2013,Consumer Staples,31,0.0595,0.3144
+2013,Energy,20,0.0552,0.4554
+2013,Financials,69,0.1511,0.5033
+2013,Health Care,56,0.1049,0.5073
+2013,Industrials,71,0.0982,0.4665
+2013,Information Technology,62,0.2116,0.4368
+2013,Materials,23,0.0276,0.2721
+2013,Real Estate,28,0.0231,0.0579
+2013,Utilities,28,0.0245,0.1459
+2014,Communication Services,18,0.1206,0.06
+2014,Consumer Discretionary,44,0.1327,0.1505
+2014,Consumer Staples,31,0.0581,0.1995
+2014,Energy,20,0.0601,0.0076
+2014,Financials,72,0.133,0.1182
+2014,Health Care,56,0.1198,0.2838
+2014,Industrials,71,0.1071,0.1526
+2014,Information Technology,64,0.1934,0.2604
+2014,Materials,23,0.026,0.0878
+2014,Real Estate,28,0.0219,0.3221
+2014,Utilities,28,0.0273,0.2965
+2015,Communication Services,18,0.108,0.1932
+2015,Consumer Discretionary,44,0.1233,0.0856
+2015,Consumer Staples,32,0.063,0.1341
+2015,Energy,20,0.0583,-0.1809
+2015,Financials,74,0.135,0.0315
+2015,Health Care,56,0.132,0.1069
+2015,Industrials,71,0.1103,-0.0036
+2015,Information Technology,68,0.192,0.0335
+2015,Materials,23,0.027,-0.0326
+2015,Real Estate,28,0.0237,0.0817
+2015,Utilities,28,0.0274,-0.0361
+2016,Communication Services,18,0.1088,0.1758
+2016,Consumer Discretionary,44,0.1408,0.0734
+2016,Consumer Staples,32,0.0692,0.0554
+2016,Energy,20,0.0503,0.4539
+2016,Financials,74,0.1428,0.1942
+2016,Health Care,56,0.125,0.0397
+2016,Industrials,73,0.1086,0.2699
+2016,Information Technology,70,0.168,0.2755
+2016,Materials,23,0.029,0.2899
+2016,Real Estate,28,0.0276,0.072
+2016,Utilities,29,0.0299,0.1881
+2017,Communication Services,18,0.1019,0.314
+2017,Consumer Discretionary,45,0.1471,0.3144
+2017,Consumer Staples,32,0.0623,0.1645
+2017,Energy,20,0.0418,0.0403
+2017,Financials,74,0.1463,0.288
+2017,Health Care,56,0.1147,0.3056
+2017,Industrials,74,0.1081,0.2887
+2017,Information Technology,71,0.2016,0.3684
+2017,Materials,23,0.025,0.2544
+2017,Real Estate,29,0.0248,0.1457
+2017,Utilities,29,0.0264,0.1705
+2018,Communication Services,18,0.1148,0.0089
+2018,Consumer Discretionary,45,0.1636,0.006
+2018,Consumer Staples,32,0.0543,-0.0257
+2018,Energy,20,0.0376,-0.185
+2018,Financials,74,0.1339,-0.0762
+2018,Health Care,57,0.0989,0.0959
+2018,Industrials,76,0.1053,-0.0892
+2018,Information Technology,71,0.2233,0.0819
+2018,Materials,23,0.0209,-0.1346
+2018,Real Estate,30,0.0209,-0.0194
+2018,Utilities,29,0.0265,0.0565
+2019,Communication Services,20,0.102,0.2894
+2019,Consumer Discretionary,45,0.1497,0.3765
+2019,Consumer Staples,32,0.0561,0.2822
+2019,Energy,20,0.0352,0.1285
+2019,Financials,74,0.1359,0.3787
+2019,Health Care,57,0.1143,0.2867
+2019,Industrials,77,0.1048,0.3563
+2019,Information Technology,73,0.2257,0.4647
+2019,Materials,24,0.0234,0.2976
+2019,Real Estate,30,0.0236,0.3173
+2019,Utilities,29,0.0292,0.2257
+2020,Communication Services,20,0.0945,0.1391
+2020,Consumer Discretionary,47,0.2264,0.34
+2020,Consumer Staples,32,0.0438,0.1488
+2020,Energy,20,0.0234,-0.2982
+2020,Financials,75,0.1143,0.1007
+2020,Health Care,57,0.0911,0.2951
+2020,Industrials,79,0.0999,0.2413
+2020,Information Technology,74,0.2488,0.4963
+2020,Materials,24,0.0177,0.2114
+2020,Real Estate,30,0.0201,-0.0203
+2020,Utilities,29,0.0202,-0.0388
+2021,Communication Services,21,0.0929,0.1509
+2021,Consumer Discretionary,47,0.2206,0.291
+2021,Consumer Staples,32,0.0425,0.1897
+2021,Energy,21,0.0264,0.6615
+2021,Financials,77,0.13,0.3071
+2021,Health Care,57,0.0945,0.2763
+2021,Industrials,79,0.0851,0.2647
+2021,Information Technology,74,0.2515,0.3659
+2021,Materials,24,0.0205,0.3551
+2021,Real Estate,30,0.0188,0.4861
+2021,Utilities,29,0.0174,0.1703
+2022,Communication Services,21,0.0885,-0.2707
+2022,Consumer Discretionary,47,0.1993,-0.2154
+2022,Consumer Staples,32,0.0471,0.0015
+2022,Energy,21,0.0439,0.608
+2022,Financials,77,0.1125,-0.1006
+2022,Health Care,58,0.0898,-0.0559
+2022,Industrials,79,0.0766,-0.0796
+2022,Information Technology,74,0.2804,-0.2523
+2022,Materials,24,0.022,-0.093
+2022,Real Estate,30,0.0194,-0.2274
+2022,Utilities,30,0.0205,0.022
+2023,Communication Services,21,0.0831,0.4307
+2023,Consumer Discretionary,48,0.2219,0.6018
+2023,Consumer Staples,32,0.043,-0.0334
+2023,Energy,21,0.0353,0.025
+2023,Financials,77,0.0984,0.2297
+2023,Health Care,58,0.0883,0.0504
+2023,Industrials,80,0.0781,0.309
+2023,Information Technology,74,0.2934,0.5282
+2023,Materials,24,0.02,0.1515
+2023,Real Estate,30,0.0182,0.119
+2023,Utilities,30,0.0204,0.0107
+2024,Communication Services,22,0.0753,0.6369
+2024,Consumer Discretionary,48,0.1564,0.2869
+2024,Consumer Staples,32,0.0414,0.0312
+2024,Energy,21,0.0292,0.1687
+2024,Financials,77,0.1,0.3144
+2024,Health Care,59,0.0843,-0.0021
+2024,Industrials,81,0.0811,0.2303
+2024,Information Technology,74,0.3739,0.2858
+2024,Materials,24,0.0197,0.0253
+2024,Real Estate,30,0.0171,0.0905
+2024,Utilities,30,0.0215,0.3183
+2025,Communication Services,22,0.0943,0.3865
+2025,Consumer Discretionary,48,0.174,0.1428
+2025,Consumer Staples,32,0.0416,0.0425
+2025,Energy,21,0.0257,0.0612
+2025,Financials,77,0.1113,0.1479
+2025,Health Care,59,0.0828,0.1064
+2025,Industrials,81,0.0841,0.2076
+2025,Information Technology,76,0.3275,0.3373
+2025,Materials,24,0.0194,0.1093
+2025,Real Estate,30,0.016,-0.0148
+2025,Utilities,30,0.0234,0.1633
+2026,Communication Services,22,0.0843,-0.0762
+2026,Consumer Discretionary,48,0.1092,0.0093
+2026,Consumer Staples,33,0.0381,0.1478
+2026,Energy,21,0.028,0.3228
+2026,Financials,77,0.0927,0.0008
+2026,Health Care,59,0.0702,0.2904
+2026,Industrials,83,0.0876,0.0968
+2026,Information Technology,76,0.4357,0.2502
+2026,Materials,24,0.0183,0.0935
+2026,Real Estate,30,0.015,0.0807
+2026,Utilities,30,0.0208,0.0245

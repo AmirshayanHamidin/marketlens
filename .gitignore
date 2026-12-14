@@ -1,0 +1,5 @@
+node_modules/
+data/raw/SnP_daily_update.csv
+data/raw/*.zip
+__pycache__/
+*.pyc
